@@ -1,0 +1,1951 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project source="5.1.0" version="1.0">
+  <lib desc="#Wiring" name="0"/>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Base" name="8"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings/>
+  <toolbar/>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(80,100)" name="Pin">
+      <a name="label" val="A1"/>
+    </comp>
+    <comp lib="1" loc="(180,100)" name="NOT Gate"/>
+    <wire from="(80,100)" to="(150,100)"/>
+    <wire from="(180,100)" to="(220,100)"/>
+    <comp lib="0" loc="(150,100)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <comp lib="0" loc="(220,100)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <comp lib="0" loc="(80,150)" name="Pin">
+      <a name="label" val="A0"/>
+    </comp>
+    <comp lib="1" loc="(180,150)" name="NOT Gate"/>
+    <wire from="(80,150)" to="(150,150)"/>
+    <wire from="(180,150)" to="(220,150)"/>
+    <comp lib="0" loc="(150,150)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <comp lib="0" loc="(220,150)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <comp lib="0" loc="(80,200)" name="Pin">
+      <a name="label" val="B1"/>
+    </comp>
+    <comp lib="1" loc="(180,200)" name="NOT Gate"/>
+    <wire from="(80,200)" to="(150,200)"/>
+    <wire from="(180,200)" to="(220,200)"/>
+    <comp lib="0" loc="(150,200)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <comp lib="0" loc="(220,200)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <comp lib="0" loc="(80,250)" name="Pin">
+      <a name="label" val="B0"/>
+    </comp>
+    <comp lib="1" loc="(180,250)" name="NOT Gate"/>
+    <wire from="(80,250)" to="(150,250)"/>
+    <wire from="(180,250)" to="(220,250)"/>
+    <comp lib="0" loc="(150,250)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <comp lib="0" loc="(220,250)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <comp lib="0" loc="(80,300)" name="Pin">
+      <a name="label" val="C1"/>
+    </comp>
+    <comp lib="1" loc="(180,300)" name="NOT Gate"/>
+    <wire from="(80,300)" to="(150,300)"/>
+    <wire from="(180,300)" to="(220,300)"/>
+    <comp lib="0" loc="(150,300)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <comp lib="0" loc="(220,300)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <comp lib="0" loc="(80,350)" name="Pin">
+      <a name="label" val="C0"/>
+    </comp>
+    <comp lib="1" loc="(180,350)" name="NOT Gate"/>
+    <wire from="(80,350)" to="(150,350)"/>
+    <wire from="(180,350)" to="(220,350)"/>
+    <comp lib="0" loc="(150,350)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <comp lib="0" loc="(220,350)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <comp lib="1" loc="(470,500)" name="AND Gate">
+      <a name="inputs" val="2"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,495)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,495)" to="(440,495)"/>
+    <comp lib="0" loc="(420,505)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,505)" to="(440,505)"/>
+    <wire from="(470,500)" to="(510,500)"/>
+    <comp lib="0" loc="(510,500)" name="Tunnel">
+      <a name="label" val="P_term_1"/>
+    </comp>
+    <comp lib="1" loc="(470,560)" name="AND Gate">
+      <a name="inputs" val="2"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,555)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,555)" to="(440,555)"/>
+    <comp lib="0" loc="(420,565)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,565)" to="(440,565)"/>
+    <wire from="(470,560)" to="(510,560)"/>
+    <comp lib="0" loc="(510,560)" name="Tunnel">
+      <a name="label" val="P_term_2"/>
+    </comp>
+    <comp lib="1" loc="(470,620)" name="AND Gate">
+      <a name="inputs" val="2"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,615)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,615)" to="(440,615)"/>
+    <comp lib="0" loc="(420,625)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,625)" to="(440,625)"/>
+    <wire from="(470,620)" to="(510,620)"/>
+    <comp lib="0" loc="(510,620)" name="Tunnel">
+      <a name="label" val="P_term_3"/>
+    </comp>
+    <comp lib="1" loc="(470,680)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,670)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,670)" to="(440,670)"/>
+    <comp lib="0" loc="(420,680)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,680)" to="(440,680)"/>
+    <comp lib="0" loc="(420,690)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,690)" to="(440,690)"/>
+    <wire from="(470,680)" to="(510,680)"/>
+    <comp lib="0" loc="(510,680)" name="Tunnel">
+      <a name="label" val="P_term_4"/>
+    </comp>
+    <comp lib="1" loc="(470,740)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,730)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,730)" to="(440,730)"/>
+    <comp lib="0" loc="(420,740)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,740)" to="(440,740)"/>
+    <comp lib="0" loc="(420,750)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,750)" to="(440,750)"/>
+    <wire from="(470,740)" to="(510,740)"/>
+    <comp lib="0" loc="(510,740)" name="Tunnel">
+      <a name="label" val="P_term_5"/>
+    </comp>
+    <comp lib="1" loc="(470,800)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,790)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,790)" to="(440,790)"/>
+    <comp lib="0" loc="(420,800)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,800)" to="(440,800)"/>
+    <comp lib="0" loc="(420,810)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,810)" to="(440,810)"/>
+    <wire from="(470,800)" to="(510,800)"/>
+    <comp lib="0" loc="(510,800)" name="Tunnel">
+      <a name="label" val="P_term_6"/>
+    </comp>
+    <comp lib="1" loc="(470,860)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,850)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,850)" to="(440,850)"/>
+    <comp lib="0" loc="(420,860)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,860)" to="(440,860)"/>
+    <comp lib="0" loc="(420,870)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,870)" to="(440,870)"/>
+    <wire from="(470,860)" to="(510,860)"/>
+    <comp lib="0" loc="(510,860)" name="Tunnel">
+      <a name="label" val="P_term_7"/>
+    </comp>
+    <comp lib="1" loc="(470,920)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,910)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,910)" to="(440,910)"/>
+    <comp lib="0" loc="(420,920)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,920)" to="(440,920)"/>
+    <comp lib="0" loc="(420,930)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,930)" to="(440,930)"/>
+    <wire from="(470,920)" to="(510,920)"/>
+    <comp lib="0" loc="(510,920)" name="Tunnel">
+      <a name="label" val="P_term_8"/>
+    </comp>
+    <comp lib="1" loc="(470,980)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,970)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,970)" to="(440,970)"/>
+    <comp lib="0" loc="(420,980)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,980)" to="(440,980)"/>
+    <comp lib="0" loc="(420,990)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,990)" to="(440,990)"/>
+    <wire from="(470,980)" to="(510,980)"/>
+    <comp lib="0" loc="(510,980)" name="Tunnel">
+      <a name="label" val="P_term_9"/>
+    </comp>
+    <comp lib="1" loc="(470,1040)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1030)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,1030)" to="(440,1030)"/>
+    <comp lib="0" loc="(420,1040)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,1040)" to="(440,1040)"/>
+    <comp lib="0" loc="(420,1050)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,1050)" to="(440,1050)"/>
+    <wire from="(470,1040)" to="(510,1040)"/>
+    <comp lib="0" loc="(510,1040)" name="Tunnel">
+      <a name="label" val="P_term_10"/>
+    </comp>
+    <comp lib="1" loc="(470,1100)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1090)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,1090)" to="(440,1090)"/>
+    <comp lib="0" loc="(420,1100)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,1100)" to="(440,1100)"/>
+    <comp lib="0" loc="(420,1110)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,1110)" to="(440,1110)"/>
+    <wire from="(470,1100)" to="(510,1100)"/>
+    <comp lib="0" loc="(510,1100)" name="Tunnel">
+      <a name="label" val="P_term_11"/>
+    </comp>
+    <comp lib="1" loc="(470,1160)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1150)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,1150)" to="(440,1150)"/>
+    <comp lib="0" loc="(420,1160)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,1160)" to="(440,1160)"/>
+    <comp lib="0" loc="(420,1170)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,1170)" to="(440,1170)"/>
+    <wire from="(470,1160)" to="(510,1160)"/>
+    <comp lib="0" loc="(510,1160)" name="Tunnel">
+      <a name="label" val="P_term_12"/>
+    </comp>
+    <comp lib="1" loc="(750,1320)" name="OR Gate">
+      <a name="inputs" val="12"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(700,1265)" name="Tunnel">
+      <a name="label" val="P_term_1"/>
+    </comp>
+    <wire from="(700,1265)" to="(720,1265)"/>
+    <comp lib="0" loc="(700,1275)" name="Tunnel">
+      <a name="label" val="P_term_2"/>
+    </comp>
+    <wire from="(700,1275)" to="(720,1275)"/>
+    <comp lib="0" loc="(700,1285)" name="Tunnel">
+      <a name="label" val="P_term_3"/>
+    </comp>
+    <wire from="(700,1285)" to="(720,1285)"/>
+    <comp lib="0" loc="(700,1295)" name="Tunnel">
+      <a name="label" val="P_term_4"/>
+    </comp>
+    <wire from="(700,1295)" to="(720,1295)"/>
+    <comp lib="0" loc="(700,1305)" name="Tunnel">
+      <a name="label" val="P_term_5"/>
+    </comp>
+    <wire from="(700,1305)" to="(720,1305)"/>
+    <comp lib="0" loc="(700,1315)" name="Tunnel">
+      <a name="label" val="P_term_6"/>
+    </comp>
+    <wire from="(700,1315)" to="(720,1315)"/>
+    <comp lib="0" loc="(700,1325)" name="Tunnel">
+      <a name="label" val="P_term_7"/>
+    </comp>
+    <wire from="(700,1325)" to="(720,1325)"/>
+    <comp lib="0" loc="(700,1335)" name="Tunnel">
+      <a name="label" val="P_term_8"/>
+    </comp>
+    <wire from="(700,1335)" to="(720,1335)"/>
+    <comp lib="0" loc="(700,1345)" name="Tunnel">
+      <a name="label" val="P_term_9"/>
+    </comp>
+    <wire from="(700,1345)" to="(720,1345)"/>
+    <comp lib="0" loc="(700,1355)" name="Tunnel">
+      <a name="label" val="P_term_10"/>
+    </comp>
+    <wire from="(700,1355)" to="(720,1355)"/>
+    <comp lib="0" loc="(700,1365)" name="Tunnel">
+      <a name="label" val="P_term_11"/>
+    </comp>
+    <wire from="(700,1365)" to="(720,1365)"/>
+    <comp lib="0" loc="(700,1375)" name="Tunnel">
+      <a name="label" val="P_term_12"/>
+    </comp>
+    <wire from="(700,1375)" to="(720,1375)"/>
+    <wire from="(750,1320)" to="(840,1320)"/>
+    <comp lib="0" loc="(920,1320)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="P"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(840,1320)" to="(920,1320)"/>
+    <comp lib="1" loc="(470,1450)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1425)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,1425)" to="(440,1425)"/>
+    <comp lib="0" loc="(420,1435)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,1435)" to="(440,1435)"/>
+    <comp lib="0" loc="(420,1445)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,1445)" to="(440,1445)"/>
+    <comp lib="0" loc="(420,1455)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,1455)" to="(440,1455)"/>
+    <comp lib="0" loc="(420,1465)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,1465)" to="(440,1465)"/>
+    <comp lib="0" loc="(420,1475)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,1475)" to="(440,1475)"/>
+    <wire from="(470,1450)" to="(510,1450)"/>
+    <comp lib="0" loc="(510,1450)" name="Tunnel">
+      <a name="label" val="Q_term_1"/>
+    </comp>
+    <comp lib="1" loc="(470,1510)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1485)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,1485)" to="(440,1485)"/>
+    <comp lib="0" loc="(420,1495)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,1495)" to="(440,1495)"/>
+    <comp lib="0" loc="(420,1505)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,1505)" to="(440,1505)"/>
+    <comp lib="0" loc="(420,1515)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,1515)" to="(440,1515)"/>
+    <comp lib="0" loc="(420,1525)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,1525)" to="(440,1525)"/>
+    <comp lib="0" loc="(420,1535)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,1535)" to="(440,1535)"/>
+    <wire from="(470,1510)" to="(510,1510)"/>
+    <comp lib="0" loc="(510,1510)" name="Tunnel">
+      <a name="label" val="Q_term_2"/>
+    </comp>
+    <comp lib="1" loc="(470,1570)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1545)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,1545)" to="(440,1545)"/>
+    <comp lib="0" loc="(420,1555)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,1555)" to="(440,1555)"/>
+    <comp lib="0" loc="(420,1565)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,1565)" to="(440,1565)"/>
+    <comp lib="0" loc="(420,1575)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,1575)" to="(440,1575)"/>
+    <comp lib="0" loc="(420,1585)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,1585)" to="(440,1585)"/>
+    <comp lib="0" loc="(420,1595)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,1595)" to="(440,1595)"/>
+    <wire from="(470,1570)" to="(510,1570)"/>
+    <comp lib="0" loc="(510,1570)" name="Tunnel">
+      <a name="label" val="Q_term_3"/>
+    </comp>
+    <comp lib="1" loc="(470,1630)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1605)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,1605)" to="(440,1605)"/>
+    <comp lib="0" loc="(420,1615)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,1615)" to="(440,1615)"/>
+    <comp lib="0" loc="(420,1625)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,1625)" to="(440,1625)"/>
+    <comp lib="0" loc="(420,1635)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,1635)" to="(440,1635)"/>
+    <comp lib="0" loc="(420,1645)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,1645)" to="(440,1645)"/>
+    <comp lib="0" loc="(420,1655)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,1655)" to="(440,1655)"/>
+    <wire from="(470,1630)" to="(510,1630)"/>
+    <comp lib="0" loc="(510,1630)" name="Tunnel">
+      <a name="label" val="Q_term_4"/>
+    </comp>
+    <comp lib="1" loc="(470,1690)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1665)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,1665)" to="(440,1665)"/>
+    <comp lib="0" loc="(420,1675)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,1675)" to="(440,1675)"/>
+    <comp lib="0" loc="(420,1685)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,1685)" to="(440,1685)"/>
+    <comp lib="0" loc="(420,1695)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,1695)" to="(440,1695)"/>
+    <comp lib="0" loc="(420,1705)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,1705)" to="(440,1705)"/>
+    <comp lib="0" loc="(420,1715)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,1715)" to="(440,1715)"/>
+    <wire from="(470,1690)" to="(510,1690)"/>
+    <comp lib="0" loc="(510,1690)" name="Tunnel">
+      <a name="label" val="Q_term_5"/>
+    </comp>
+    <comp lib="1" loc="(470,1750)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1725)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,1725)" to="(440,1725)"/>
+    <comp lib="0" loc="(420,1735)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,1735)" to="(440,1735)"/>
+    <comp lib="0" loc="(420,1745)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,1745)" to="(440,1745)"/>
+    <comp lib="0" loc="(420,1755)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,1755)" to="(440,1755)"/>
+    <comp lib="0" loc="(420,1765)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,1765)" to="(440,1765)"/>
+    <comp lib="0" loc="(420,1775)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,1775)" to="(440,1775)"/>
+    <wire from="(470,1750)" to="(510,1750)"/>
+    <comp lib="0" loc="(510,1750)" name="Tunnel">
+      <a name="label" val="Q_term_6"/>
+    </comp>
+    <comp lib="1" loc="(470,1810)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1785)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,1785)" to="(440,1785)"/>
+    <comp lib="0" loc="(420,1795)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,1795)" to="(440,1795)"/>
+    <comp lib="0" loc="(420,1805)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,1805)" to="(440,1805)"/>
+    <comp lib="0" loc="(420,1815)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,1815)" to="(440,1815)"/>
+    <comp lib="0" loc="(420,1825)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,1825)" to="(440,1825)"/>
+    <comp lib="0" loc="(420,1835)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,1835)" to="(440,1835)"/>
+    <wire from="(470,1810)" to="(510,1810)"/>
+    <comp lib="0" loc="(510,1810)" name="Tunnel">
+      <a name="label" val="Q_term_7"/>
+    </comp>
+    <comp lib="1" loc="(470,1870)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1845)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,1845)" to="(440,1845)"/>
+    <comp lib="0" loc="(420,1855)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,1855)" to="(440,1855)"/>
+    <comp lib="0" loc="(420,1865)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,1865)" to="(440,1865)"/>
+    <comp lib="0" loc="(420,1875)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,1875)" to="(440,1875)"/>
+    <comp lib="0" loc="(420,1885)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,1885)" to="(440,1885)"/>
+    <comp lib="0" loc="(420,1895)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,1895)" to="(440,1895)"/>
+    <wire from="(470,1870)" to="(510,1870)"/>
+    <comp lib="0" loc="(510,1870)" name="Tunnel">
+      <a name="label" val="Q_term_8"/>
+    </comp>
+    <comp lib="1" loc="(470,1930)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1905)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,1905)" to="(440,1905)"/>
+    <comp lib="0" loc="(420,1915)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,1915)" to="(440,1915)"/>
+    <comp lib="0" loc="(420,1925)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,1925)" to="(440,1925)"/>
+    <comp lib="0" loc="(420,1935)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,1935)" to="(440,1935)"/>
+    <comp lib="0" loc="(420,1945)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,1945)" to="(440,1945)"/>
+    <comp lib="0" loc="(420,1955)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,1955)" to="(440,1955)"/>
+    <wire from="(470,1930)" to="(510,1930)"/>
+    <comp lib="0" loc="(510,1930)" name="Tunnel">
+      <a name="label" val="Q_term_9"/>
+    </comp>
+    <comp lib="1" loc="(470,1990)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,1965)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,1965)" to="(440,1965)"/>
+    <comp lib="0" loc="(420,1975)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,1975)" to="(440,1975)"/>
+    <comp lib="0" loc="(420,1985)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,1985)" to="(440,1985)"/>
+    <comp lib="0" loc="(420,1995)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,1995)" to="(440,1995)"/>
+    <comp lib="0" loc="(420,2005)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,2005)" to="(440,2005)"/>
+    <comp lib="0" loc="(420,2015)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,2015)" to="(440,2015)"/>
+    <wire from="(470,1990)" to="(510,1990)"/>
+    <comp lib="0" loc="(510,1990)" name="Tunnel">
+      <a name="label" val="Q_term_10"/>
+    </comp>
+    <comp lib="1" loc="(750,2270)" name="OR Gate">
+      <a name="inputs" val="10"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(700,2225)" name="Tunnel">
+      <a name="label" val="Q_term_1"/>
+    </comp>
+    <wire from="(700,2225)" to="(720,2225)"/>
+    <comp lib="0" loc="(700,2235)" name="Tunnel">
+      <a name="label" val="Q_term_2"/>
+    </comp>
+    <wire from="(700,2235)" to="(720,2235)"/>
+    <comp lib="0" loc="(700,2245)" name="Tunnel">
+      <a name="label" val="Q_term_3"/>
+    </comp>
+    <wire from="(700,2245)" to="(720,2245)"/>
+    <comp lib="0" loc="(700,2255)" name="Tunnel">
+      <a name="label" val="Q_term_4"/>
+    </comp>
+    <wire from="(700,2255)" to="(720,2255)"/>
+    <comp lib="0" loc="(700,2265)" name="Tunnel">
+      <a name="label" val="Q_term_5"/>
+    </comp>
+    <wire from="(700,2265)" to="(720,2265)"/>
+    <comp lib="0" loc="(700,2275)" name="Tunnel">
+      <a name="label" val="Q_term_6"/>
+    </comp>
+    <wire from="(700,2275)" to="(720,2275)"/>
+    <comp lib="0" loc="(700,2285)" name="Tunnel">
+      <a name="label" val="Q_term_7"/>
+    </comp>
+    <wire from="(700,2285)" to="(720,2285)"/>
+    <comp lib="0" loc="(700,2295)" name="Tunnel">
+      <a name="label" val="Q_term_8"/>
+    </comp>
+    <wire from="(700,2295)" to="(720,2295)"/>
+    <comp lib="0" loc="(700,2305)" name="Tunnel">
+      <a name="label" val="Q_term_9"/>
+    </comp>
+    <wire from="(700,2305)" to="(720,2305)"/>
+    <comp lib="0" loc="(700,2315)" name="Tunnel">
+      <a name="label" val="Q_term_10"/>
+    </comp>
+    <wire from="(700,2315)" to="(720,2315)"/>
+    <wire from="(750,2270)" to="(840,2270)"/>
+    <comp lib="0" loc="(920,2270)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(840,2270)" to="(920,2270)"/>
+    <comp lib="1" loc="(470,2400)" name="AND Gate">
+      <a name="inputs" val="4"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,2385)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,2385)" to="(440,2385)"/>
+    <comp lib="0" loc="(420,2395)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,2395)" to="(440,2395)"/>
+    <comp lib="0" loc="(420,2405)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,2405)" to="(440,2405)"/>
+    <comp lib="0" loc="(420,2415)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,2415)" to="(440,2415)"/>
+    <wire from="(470,2400)" to="(510,2400)"/>
+    <comp lib="0" loc="(510,2400)" name="Tunnel">
+      <a name="label" val="R_term_1"/>
+    </comp>
+    <comp lib="1" loc="(470,2460)" name="AND Gate">
+      <a name="inputs" val="4"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,2445)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,2445)" to="(440,2445)"/>
+    <comp lib="0" loc="(420,2455)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,2455)" to="(440,2455)"/>
+    <comp lib="0" loc="(420,2465)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,2465)" to="(440,2465)"/>
+    <comp lib="0" loc="(420,2475)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,2475)" to="(440,2475)"/>
+    <wire from="(470,2460)" to="(510,2460)"/>
+    <comp lib="0" loc="(510,2460)" name="Tunnel">
+      <a name="label" val="R_term_2"/>
+    </comp>
+    <comp lib="1" loc="(470,2520)" name="AND Gate">
+      <a name="inputs" val="5"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,2500)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,2500)" to="(440,2500)"/>
+    <comp lib="0" loc="(420,2510)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,2510)" to="(440,2510)"/>
+    <comp lib="0" loc="(420,2520)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,2520)" to="(440,2520)"/>
+    <comp lib="0" loc="(420,2530)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,2530)" to="(440,2530)"/>
+    <comp lib="0" loc="(420,2540)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,2540)" to="(440,2540)"/>
+    <wire from="(470,2520)" to="(510,2520)"/>
+    <comp lib="0" loc="(510,2520)" name="Tunnel">
+      <a name="label" val="R_term_3"/>
+    </comp>
+    <comp lib="1" loc="(470,2580)" name="AND Gate">
+      <a name="inputs" val="5"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,2560)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,2560)" to="(440,2560)"/>
+    <comp lib="0" loc="(420,2570)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,2570)" to="(440,2570)"/>
+    <comp lib="0" loc="(420,2580)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,2580)" to="(440,2580)"/>
+    <comp lib="0" loc="(420,2590)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,2590)" to="(440,2590)"/>
+    <comp lib="0" loc="(420,2600)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,2600)" to="(440,2600)"/>
+    <wire from="(470,2580)" to="(510,2580)"/>
+    <comp lib="0" loc="(510,2580)" name="Tunnel">
+      <a name="label" val="R_term_4"/>
+    </comp>
+    <comp lib="1" loc="(470,2640)" name="AND Gate">
+      <a name="inputs" val="4"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,2625)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,2625)" to="(440,2625)"/>
+    <comp lib="0" loc="(420,2635)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,2635)" to="(440,2635)"/>
+    <comp lib="0" loc="(420,2645)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,2645)" to="(440,2645)"/>
+    <comp lib="0" loc="(420,2655)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,2655)" to="(440,2655)"/>
+    <wire from="(470,2640)" to="(510,2640)"/>
+    <comp lib="0" loc="(510,2640)" name="Tunnel">
+      <a name="label" val="R_term_5"/>
+    </comp>
+    <comp lib="1" loc="(470,2700)" name="AND Gate">
+      <a name="inputs" val="5"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,2680)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,2680)" to="(440,2680)"/>
+    <comp lib="0" loc="(420,2690)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,2690)" to="(440,2690)"/>
+    <comp lib="0" loc="(420,2700)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,2700)" to="(440,2700)"/>
+    <comp lib="0" loc="(420,2710)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,2710)" to="(440,2710)"/>
+    <comp lib="0" loc="(420,2720)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,2720)" to="(440,2720)"/>
+    <wire from="(470,2700)" to="(510,2700)"/>
+    <comp lib="0" loc="(510,2700)" name="Tunnel">
+      <a name="label" val="R_term_6"/>
+    </comp>
+    <comp lib="1" loc="(750,3220)" name="OR Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(700,3195)" name="Tunnel">
+      <a name="label" val="R_term_1"/>
+    </comp>
+    <wire from="(700,3195)" to="(720,3195)"/>
+    <comp lib="0" loc="(700,3205)" name="Tunnel">
+      <a name="label" val="R_term_2"/>
+    </comp>
+    <wire from="(700,3205)" to="(720,3205)"/>
+    <comp lib="0" loc="(700,3215)" name="Tunnel">
+      <a name="label" val="R_term_3"/>
+    </comp>
+    <wire from="(700,3215)" to="(720,3215)"/>
+    <comp lib="0" loc="(700,3225)" name="Tunnel">
+      <a name="label" val="R_term_4"/>
+    </comp>
+    <wire from="(700,3225)" to="(720,3225)"/>
+    <comp lib="0" loc="(700,3235)" name="Tunnel">
+      <a name="label" val="R_term_5"/>
+    </comp>
+    <wire from="(700,3235)" to="(720,3235)"/>
+    <comp lib="0" loc="(700,3245)" name="Tunnel">
+      <a name="label" val="R_term_6"/>
+    </comp>
+    <wire from="(700,3245)" to="(720,3245)"/>
+    <wire from="(750,3220)" to="(840,3220)"/>
+    <comp lib="0" loc="(920,3220)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="R"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(840,3220)" to="(920,3220)"/>
+    <comp lib="1" loc="(470,3350)" name="AND Gate">
+      <a name="inputs" val="2"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3345)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,3345)" to="(440,3345)"/>
+    <comp lib="0" loc="(420,3355)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,3355)" to="(440,3355)"/>
+    <wire from="(470,3350)" to="(510,3350)"/>
+    <comp lib="0" loc="(510,3350)" name="Tunnel">
+      <a name="label" val="S_term_1"/>
+    </comp>
+    <comp lib="1" loc="(470,3410)" name="AND Gate">
+      <a name="inputs" val="2"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3405)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,3405)" to="(440,3405)"/>
+    <comp lib="0" loc="(420,3415)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,3415)" to="(440,3415)"/>
+    <wire from="(470,3410)" to="(510,3410)"/>
+    <comp lib="0" loc="(510,3410)" name="Tunnel">
+      <a name="label" val="S_term_2"/>
+    </comp>
+    <comp lib="1" loc="(470,3470)" name="AND Gate">
+      <a name="inputs" val="2"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3465)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,3465)" to="(440,3465)"/>
+    <comp lib="0" loc="(420,3475)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,3475)" to="(440,3475)"/>
+    <wire from="(470,3470)" to="(510,3470)"/>
+    <comp lib="0" loc="(510,3470)" name="Tunnel">
+      <a name="label" val="S_term_3"/>
+    </comp>
+    <comp lib="1" loc="(470,3530)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3520)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,3520)" to="(440,3520)"/>
+    <comp lib="0" loc="(420,3530)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,3530)" to="(440,3530)"/>
+    <comp lib="0" loc="(420,3540)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,3540)" to="(440,3540)"/>
+    <wire from="(470,3530)" to="(510,3530)"/>
+    <comp lib="0" loc="(510,3530)" name="Tunnel">
+      <a name="label" val="S_term_4"/>
+    </comp>
+    <comp lib="1" loc="(470,3590)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3580)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,3580)" to="(440,3580)"/>
+    <comp lib="0" loc="(420,3590)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,3590)" to="(440,3590)"/>
+    <comp lib="0" loc="(420,3600)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,3600)" to="(440,3600)"/>
+    <wire from="(470,3590)" to="(510,3590)"/>
+    <comp lib="0" loc="(510,3590)" name="Tunnel">
+      <a name="label" val="S_term_5"/>
+    </comp>
+    <comp lib="1" loc="(470,3650)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3640)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,3640)" to="(440,3640)"/>
+    <comp lib="0" loc="(420,3650)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,3650)" to="(440,3650)"/>
+    <comp lib="0" loc="(420,3660)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,3660)" to="(440,3660)"/>
+    <wire from="(470,3650)" to="(510,3650)"/>
+    <comp lib="0" loc="(510,3650)" name="Tunnel">
+      <a name="label" val="S_term_6"/>
+    </comp>
+    <comp lib="1" loc="(470,3710)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3700)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,3700)" to="(440,3700)"/>
+    <comp lib="0" loc="(420,3710)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,3710)" to="(440,3710)"/>
+    <comp lib="0" loc="(420,3720)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,3720)" to="(440,3720)"/>
+    <wire from="(470,3710)" to="(510,3710)"/>
+    <comp lib="0" loc="(510,3710)" name="Tunnel">
+      <a name="label" val="S_term_7"/>
+    </comp>
+    <comp lib="1" loc="(470,3770)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3760)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,3760)" to="(440,3760)"/>
+    <comp lib="0" loc="(420,3770)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,3770)" to="(440,3770)"/>
+    <comp lib="0" loc="(420,3780)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,3780)" to="(440,3780)"/>
+    <wire from="(470,3770)" to="(510,3770)"/>
+    <comp lib="0" loc="(510,3770)" name="Tunnel">
+      <a name="label" val="S_term_8"/>
+    </comp>
+    <comp lib="1" loc="(470,3830)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3820)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,3820)" to="(440,3820)"/>
+    <comp lib="0" loc="(420,3830)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,3830)" to="(440,3830)"/>
+    <comp lib="0" loc="(420,3840)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,3840)" to="(440,3840)"/>
+    <wire from="(470,3830)" to="(510,3830)"/>
+    <comp lib="0" loc="(510,3830)" name="Tunnel">
+      <a name="label" val="S_term_9"/>
+    </comp>
+    <comp lib="1" loc="(470,3890)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3880)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,3880)" to="(440,3880)"/>
+    <comp lib="0" loc="(420,3890)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,3890)" to="(440,3890)"/>
+    <comp lib="0" loc="(420,3900)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,3900)" to="(440,3900)"/>
+    <wire from="(470,3890)" to="(510,3890)"/>
+    <comp lib="0" loc="(510,3890)" name="Tunnel">
+      <a name="label" val="S_term_10"/>
+    </comp>
+    <comp lib="1" loc="(470,3950)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,3940)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,3940)" to="(440,3940)"/>
+    <comp lib="0" loc="(420,3950)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,3950)" to="(440,3950)"/>
+    <comp lib="0" loc="(420,3960)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,3960)" to="(440,3960)"/>
+    <wire from="(470,3950)" to="(510,3950)"/>
+    <comp lib="0" loc="(510,3950)" name="Tunnel">
+      <a name="label" val="S_term_11"/>
+    </comp>
+    <comp lib="1" loc="(470,4010)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4000)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,4000)" to="(440,4000)"/>
+    <comp lib="0" loc="(420,4010)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,4010)" to="(440,4010)"/>
+    <comp lib="0" loc="(420,4020)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,4020)" to="(440,4020)"/>
+    <wire from="(470,4010)" to="(510,4010)"/>
+    <comp lib="0" loc="(510,4010)" name="Tunnel">
+      <a name="label" val="S_term_12"/>
+    </comp>
+    <comp lib="1" loc="(750,4170)" name="OR Gate">
+      <a name="inputs" val="12"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(700,4115)" name="Tunnel">
+      <a name="label" val="S_term_1"/>
+    </comp>
+    <wire from="(700,4115)" to="(720,4115)"/>
+    <comp lib="0" loc="(700,4125)" name="Tunnel">
+      <a name="label" val="S_term_2"/>
+    </comp>
+    <wire from="(700,4125)" to="(720,4125)"/>
+    <comp lib="0" loc="(700,4135)" name="Tunnel">
+      <a name="label" val="S_term_3"/>
+    </comp>
+    <wire from="(700,4135)" to="(720,4135)"/>
+    <comp lib="0" loc="(700,4145)" name="Tunnel">
+      <a name="label" val="S_term_4"/>
+    </comp>
+    <wire from="(700,4145)" to="(720,4145)"/>
+    <comp lib="0" loc="(700,4155)" name="Tunnel">
+      <a name="label" val="S_term_5"/>
+    </comp>
+    <wire from="(700,4155)" to="(720,4155)"/>
+    <comp lib="0" loc="(700,4165)" name="Tunnel">
+      <a name="label" val="S_term_6"/>
+    </comp>
+    <wire from="(700,4165)" to="(720,4165)"/>
+    <comp lib="0" loc="(700,4175)" name="Tunnel">
+      <a name="label" val="S_term_7"/>
+    </comp>
+    <wire from="(700,4175)" to="(720,4175)"/>
+    <comp lib="0" loc="(700,4185)" name="Tunnel">
+      <a name="label" val="S_term_8"/>
+    </comp>
+    <wire from="(700,4185)" to="(720,4185)"/>
+    <comp lib="0" loc="(700,4195)" name="Tunnel">
+      <a name="label" val="S_term_9"/>
+    </comp>
+    <wire from="(700,4195)" to="(720,4195)"/>
+    <comp lib="0" loc="(700,4205)" name="Tunnel">
+      <a name="label" val="S_term_10"/>
+    </comp>
+    <wire from="(700,4205)" to="(720,4205)"/>
+    <comp lib="0" loc="(700,4215)" name="Tunnel">
+      <a name="label" val="S_term_11"/>
+    </comp>
+    <wire from="(700,4215)" to="(720,4215)"/>
+    <comp lib="0" loc="(700,4225)" name="Tunnel">
+      <a name="label" val="S_term_12"/>
+    </comp>
+    <wire from="(700,4225)" to="(720,4225)"/>
+    <wire from="(750,4170)" to="(840,4170)"/>
+    <comp lib="0" loc="(920,4170)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="S"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(840,4170)" to="(920,4170)"/>
+    <comp lib="1" loc="(470,4300)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4275)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,4275)" to="(440,4275)"/>
+    <comp lib="0" loc="(420,4285)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,4285)" to="(440,4285)"/>
+    <comp lib="0" loc="(420,4295)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,4295)" to="(440,4295)"/>
+    <comp lib="0" loc="(420,4305)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,4305)" to="(440,4305)"/>
+    <comp lib="0" loc="(420,4315)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,4315)" to="(440,4315)"/>
+    <comp lib="0" loc="(420,4325)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,4325)" to="(440,4325)"/>
+    <wire from="(470,4300)" to="(510,4300)"/>
+    <comp lib="0" loc="(510,4300)" name="Tunnel">
+      <a name="label" val="T_term_1"/>
+    </comp>
+    <comp lib="1" loc="(470,4360)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4335)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,4335)" to="(440,4335)"/>
+    <comp lib="0" loc="(420,4345)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,4345)" to="(440,4345)"/>
+    <comp lib="0" loc="(420,4355)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,4355)" to="(440,4355)"/>
+    <comp lib="0" loc="(420,4365)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,4365)" to="(440,4365)"/>
+    <comp lib="0" loc="(420,4375)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,4375)" to="(440,4375)"/>
+    <comp lib="0" loc="(420,4385)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,4385)" to="(440,4385)"/>
+    <wire from="(470,4360)" to="(510,4360)"/>
+    <comp lib="0" loc="(510,4360)" name="Tunnel">
+      <a name="label" val="T_term_2"/>
+    </comp>
+    <comp lib="1" loc="(470,4420)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4395)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,4395)" to="(440,4395)"/>
+    <comp lib="0" loc="(420,4405)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,4405)" to="(440,4405)"/>
+    <comp lib="0" loc="(420,4415)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,4415)" to="(440,4415)"/>
+    <comp lib="0" loc="(420,4425)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,4425)" to="(440,4425)"/>
+    <comp lib="0" loc="(420,4435)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,4435)" to="(440,4435)"/>
+    <comp lib="0" loc="(420,4445)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,4445)" to="(440,4445)"/>
+    <wire from="(470,4420)" to="(510,4420)"/>
+    <comp lib="0" loc="(510,4420)" name="Tunnel">
+      <a name="label" val="T_term_3"/>
+    </comp>
+    <comp lib="1" loc="(470,4480)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4455)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,4455)" to="(440,4455)"/>
+    <comp lib="0" loc="(420,4465)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,4465)" to="(440,4465)"/>
+    <comp lib="0" loc="(420,4475)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,4475)" to="(440,4475)"/>
+    <comp lib="0" loc="(420,4485)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,4485)" to="(440,4485)"/>
+    <comp lib="0" loc="(420,4495)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,4495)" to="(440,4495)"/>
+    <comp lib="0" loc="(420,4505)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,4505)" to="(440,4505)"/>
+    <wire from="(470,4480)" to="(510,4480)"/>
+    <comp lib="0" loc="(510,4480)" name="Tunnel">
+      <a name="label" val="T_term_4"/>
+    </comp>
+    <comp lib="1" loc="(470,4540)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4515)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,4515)" to="(440,4515)"/>
+    <comp lib="0" loc="(420,4525)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,4525)" to="(440,4525)"/>
+    <comp lib="0" loc="(420,4535)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,4535)" to="(440,4535)"/>
+    <comp lib="0" loc="(420,4545)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,4545)" to="(440,4545)"/>
+    <comp lib="0" loc="(420,4555)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,4555)" to="(440,4555)"/>
+    <comp lib="0" loc="(420,4565)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,4565)" to="(440,4565)"/>
+    <wire from="(470,4540)" to="(510,4540)"/>
+    <comp lib="0" loc="(510,4540)" name="Tunnel">
+      <a name="label" val="T_term_5"/>
+    </comp>
+    <comp lib="1" loc="(470,4600)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4575)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,4575)" to="(440,4575)"/>
+    <comp lib="0" loc="(420,4585)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,4585)" to="(440,4585)"/>
+    <comp lib="0" loc="(420,4595)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,4595)" to="(440,4595)"/>
+    <comp lib="0" loc="(420,4605)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,4605)" to="(440,4605)"/>
+    <comp lib="0" loc="(420,4615)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,4615)" to="(440,4615)"/>
+    <comp lib="0" loc="(420,4625)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,4625)" to="(440,4625)"/>
+    <wire from="(470,4600)" to="(510,4600)"/>
+    <comp lib="0" loc="(510,4600)" name="Tunnel">
+      <a name="label" val="T_term_6"/>
+    </comp>
+    <comp lib="1" loc="(470,4660)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4635)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,4635)" to="(440,4635)"/>
+    <comp lib="0" loc="(420,4645)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,4645)" to="(440,4645)"/>
+    <comp lib="0" loc="(420,4655)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,4655)" to="(440,4655)"/>
+    <comp lib="0" loc="(420,4665)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,4665)" to="(440,4665)"/>
+    <comp lib="0" loc="(420,4675)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,4675)" to="(440,4675)"/>
+    <comp lib="0" loc="(420,4685)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,4685)" to="(440,4685)"/>
+    <wire from="(470,4660)" to="(510,4660)"/>
+    <comp lib="0" loc="(510,4660)" name="Tunnel">
+      <a name="label" val="T_term_7"/>
+    </comp>
+    <comp lib="1" loc="(470,4720)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4695)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,4695)" to="(440,4695)"/>
+    <comp lib="0" loc="(420,4705)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,4705)" to="(440,4705)"/>
+    <comp lib="0" loc="(420,4715)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,4715)" to="(440,4715)"/>
+    <comp lib="0" loc="(420,4725)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,4725)" to="(440,4725)"/>
+    <comp lib="0" loc="(420,4735)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,4735)" to="(440,4735)"/>
+    <comp lib="0" loc="(420,4745)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,4745)" to="(440,4745)"/>
+    <wire from="(470,4720)" to="(510,4720)"/>
+    <comp lib="0" loc="(510,4720)" name="Tunnel">
+      <a name="label" val="T_term_8"/>
+    </comp>
+    <comp lib="1" loc="(470,4780)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4755)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,4755)" to="(440,4755)"/>
+    <comp lib="0" loc="(420,4765)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,4765)" to="(440,4765)"/>
+    <comp lib="0" loc="(420,4775)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,4775)" to="(440,4775)"/>
+    <comp lib="0" loc="(420,4785)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,4785)" to="(440,4785)"/>
+    <comp lib="0" loc="(420,4795)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,4795)" to="(440,4795)"/>
+    <comp lib="0" loc="(420,4805)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,4805)" to="(440,4805)"/>
+    <wire from="(470,4780)" to="(510,4780)"/>
+    <comp lib="0" loc="(510,4780)" name="Tunnel">
+      <a name="label" val="T_term_9"/>
+    </comp>
+    <comp lib="1" loc="(470,4840)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,4815)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,4815)" to="(440,4815)"/>
+    <comp lib="0" loc="(420,4825)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,4825)" to="(440,4825)"/>
+    <comp lib="0" loc="(420,4835)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,4835)" to="(440,4835)"/>
+    <comp lib="0" loc="(420,4845)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,4845)" to="(440,4845)"/>
+    <comp lib="0" loc="(420,4855)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,4855)" to="(440,4855)"/>
+    <comp lib="0" loc="(420,4865)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,4865)" to="(440,4865)"/>
+    <wire from="(470,4840)" to="(510,4840)"/>
+    <comp lib="0" loc="(510,4840)" name="Tunnel">
+      <a name="label" val="T_term_10"/>
+    </comp>
+    <comp lib="1" loc="(750,5120)" name="OR Gate">
+      <a name="inputs" val="10"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(700,5075)" name="Tunnel">
+      <a name="label" val="T_term_1"/>
+    </comp>
+    <wire from="(700,5075)" to="(720,5075)"/>
+    <comp lib="0" loc="(700,5085)" name="Tunnel">
+      <a name="label" val="T_term_2"/>
+    </comp>
+    <wire from="(700,5085)" to="(720,5085)"/>
+    <comp lib="0" loc="(700,5095)" name="Tunnel">
+      <a name="label" val="T_term_3"/>
+    </comp>
+    <wire from="(700,5095)" to="(720,5095)"/>
+    <comp lib="0" loc="(700,5105)" name="Tunnel">
+      <a name="label" val="T_term_4"/>
+    </comp>
+    <wire from="(700,5105)" to="(720,5105)"/>
+    <comp lib="0" loc="(700,5115)" name="Tunnel">
+      <a name="label" val="T_term_5"/>
+    </comp>
+    <wire from="(700,5115)" to="(720,5115)"/>
+    <comp lib="0" loc="(700,5125)" name="Tunnel">
+      <a name="label" val="T_term_6"/>
+    </comp>
+    <wire from="(700,5125)" to="(720,5125)"/>
+    <comp lib="0" loc="(700,5135)" name="Tunnel">
+      <a name="label" val="T_term_7"/>
+    </comp>
+    <wire from="(700,5135)" to="(720,5135)"/>
+    <comp lib="0" loc="(700,5145)" name="Tunnel">
+      <a name="label" val="T_term_8"/>
+    </comp>
+    <wire from="(700,5145)" to="(720,5145)"/>
+    <comp lib="0" loc="(700,5155)" name="Tunnel">
+      <a name="label" val="T_term_9"/>
+    </comp>
+    <wire from="(700,5155)" to="(720,5155)"/>
+    <comp lib="0" loc="(700,5165)" name="Tunnel">
+      <a name="label" val="T_term_10"/>
+    </comp>
+    <wire from="(700,5165)" to="(720,5165)"/>
+    <wire from="(750,5120)" to="(840,5120)"/>
+    <comp lib="0" loc="(920,5120)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="T"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(840,5120)" to="(920,5120)"/>
+    <comp lib="1" loc="(470,5250)" name="AND Gate">
+      <a name="inputs" val="4"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,5235)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,5235)" to="(440,5235)"/>
+    <comp lib="0" loc="(420,5245)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,5245)" to="(440,5245)"/>
+    <comp lib="0" loc="(420,5255)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,5255)" to="(440,5255)"/>
+    <comp lib="0" loc="(420,5265)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,5265)" to="(440,5265)"/>
+    <wire from="(470,5250)" to="(510,5250)"/>
+    <comp lib="0" loc="(510,5250)" name="Tunnel">
+      <a name="label" val="U_term_1"/>
+    </comp>
+    <comp lib="1" loc="(470,5310)" name="AND Gate">
+      <a name="inputs" val="4"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,5295)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,5295)" to="(440,5295)"/>
+    <comp lib="0" loc="(420,5305)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,5305)" to="(440,5305)"/>
+    <comp lib="0" loc="(420,5315)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,5315)" to="(440,5315)"/>
+    <comp lib="0" loc="(420,5325)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,5325)" to="(440,5325)"/>
+    <wire from="(470,5310)" to="(510,5310)"/>
+    <comp lib="0" loc="(510,5310)" name="Tunnel">
+      <a name="label" val="U_term_2"/>
+    </comp>
+    <comp lib="1" loc="(470,5370)" name="AND Gate">
+      <a name="inputs" val="5"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,5350)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,5350)" to="(440,5350)"/>
+    <comp lib="0" loc="(420,5360)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,5360)" to="(440,5360)"/>
+    <comp lib="0" loc="(420,5370)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,5370)" to="(440,5370)"/>
+    <comp lib="0" loc="(420,5380)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,5380)" to="(440,5380)"/>
+    <comp lib="0" loc="(420,5390)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,5390)" to="(440,5390)"/>
+    <wire from="(470,5370)" to="(510,5370)"/>
+    <comp lib="0" loc="(510,5370)" name="Tunnel">
+      <a name="label" val="U_term_3"/>
+    </comp>
+    <comp lib="1" loc="(470,5430)" name="AND Gate">
+      <a name="inputs" val="5"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,5410)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,5410)" to="(440,5410)"/>
+    <comp lib="0" loc="(420,5420)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,5420)" to="(440,5420)"/>
+    <comp lib="0" loc="(420,5430)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,5430)" to="(440,5430)"/>
+    <comp lib="0" loc="(420,5440)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,5440)" to="(440,5440)"/>
+    <comp lib="0" loc="(420,5450)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,5450)" to="(440,5450)"/>
+    <wire from="(470,5430)" to="(510,5430)"/>
+    <comp lib="0" loc="(510,5430)" name="Tunnel">
+      <a name="label" val="U_term_4"/>
+    </comp>
+    <comp lib="1" loc="(470,5490)" name="AND Gate">
+      <a name="inputs" val="4"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,5475)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,5475)" to="(440,5475)"/>
+    <comp lib="0" loc="(420,5485)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,5485)" to="(440,5485)"/>
+    <comp lib="0" loc="(420,5495)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,5495)" to="(440,5495)"/>
+    <comp lib="0" loc="(420,5505)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,5505)" to="(440,5505)"/>
+    <wire from="(470,5490)" to="(510,5490)"/>
+    <comp lib="0" loc="(510,5490)" name="Tunnel">
+      <a name="label" val="U_term_5"/>
+    </comp>
+    <comp lib="1" loc="(470,5550)" name="AND Gate">
+      <a name="inputs" val="5"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,5530)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,5530)" to="(440,5530)"/>
+    <comp lib="0" loc="(420,5540)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,5540)" to="(440,5540)"/>
+    <comp lib="0" loc="(420,5550)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,5550)" to="(440,5550)"/>
+    <comp lib="0" loc="(420,5560)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,5560)" to="(440,5560)"/>
+    <comp lib="0" loc="(420,5570)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,5570)" to="(440,5570)"/>
+    <wire from="(470,5550)" to="(510,5550)"/>
+    <comp lib="0" loc="(510,5550)" name="Tunnel">
+      <a name="label" val="U_term_6"/>
+    </comp>
+    <comp lib="1" loc="(750,6070)" name="OR Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(700,6045)" name="Tunnel">
+      <a name="label" val="U_term_1"/>
+    </comp>
+    <wire from="(700,6045)" to="(720,6045)"/>
+    <comp lib="0" loc="(700,6055)" name="Tunnel">
+      <a name="label" val="U_term_2"/>
+    </comp>
+    <wire from="(700,6055)" to="(720,6055)"/>
+    <comp lib="0" loc="(700,6065)" name="Tunnel">
+      <a name="label" val="U_term_3"/>
+    </comp>
+    <wire from="(700,6065)" to="(720,6065)"/>
+    <comp lib="0" loc="(700,6075)" name="Tunnel">
+      <a name="label" val="U_term_4"/>
+    </comp>
+    <wire from="(700,6075)" to="(720,6075)"/>
+    <comp lib="0" loc="(700,6085)" name="Tunnel">
+      <a name="label" val="U_term_5"/>
+    </comp>
+    <wire from="(700,6085)" to="(720,6085)"/>
+    <comp lib="0" loc="(700,6095)" name="Tunnel">
+      <a name="label" val="U_term_6"/>
+    </comp>
+    <wire from="(700,6095)" to="(720,6095)"/>
+    <wire from="(750,6070)" to="(840,6070)"/>
+    <comp lib="0" loc="(920,6070)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="U"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(840,6070)" to="(920,6070)"/>
+    <comp lib="1" loc="(470,6200)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,6175)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,6175)" to="(440,6175)"/>
+    <comp lib="0" loc="(420,6185)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,6185)" to="(440,6185)"/>
+    <comp lib="0" loc="(420,6195)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,6195)" to="(440,6195)"/>
+    <comp lib="0" loc="(420,6205)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,6205)" to="(440,6205)"/>
+    <comp lib="0" loc="(420,6215)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,6215)" to="(440,6215)"/>
+    <comp lib="0" loc="(420,6225)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,6225)" to="(440,6225)"/>
+    <wire from="(470,6200)" to="(510,6200)"/>
+    <comp lib="0" loc="(510,6200)" name="Tunnel">
+      <a name="label" val="V_term_1"/>
+    </comp>
+    <comp lib="1" loc="(470,6260)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,6235)" name="Tunnel">
+      <a name="label" val="nA1"/>
+    </comp>
+    <wire from="(420,6235)" to="(440,6235)"/>
+    <comp lib="0" loc="(420,6245)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,6245)" to="(440,6245)"/>
+    <comp lib="0" loc="(420,6255)" name="Tunnel">
+      <a name="label" val="nB1"/>
+    </comp>
+    <wire from="(420,6255)" to="(440,6255)"/>
+    <comp lib="0" loc="(420,6265)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,6265)" to="(440,6265)"/>
+    <comp lib="0" loc="(420,6275)" name="Tunnel">
+      <a name="label" val="nC1"/>
+    </comp>
+    <wire from="(420,6275)" to="(440,6275)"/>
+    <comp lib="0" loc="(420,6285)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,6285)" to="(440,6285)"/>
+    <wire from="(470,6260)" to="(510,6260)"/>
+    <comp lib="0" loc="(510,6260)" name="Tunnel">
+      <a name="label" val="V_term_2"/>
+    </comp>
+    <comp lib="1" loc="(470,6320)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,6295)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,6295)" to="(440,6295)"/>
+    <comp lib="0" loc="(420,6305)" name="Tunnel">
+      <a name="label" val="nA0"/>
+    </comp>
+    <wire from="(420,6305)" to="(440,6305)"/>
+    <comp lib="0" loc="(420,6315)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,6315)" to="(440,6315)"/>
+    <comp lib="0" loc="(420,6325)" name="Tunnel">
+      <a name="label" val="nB0"/>
+    </comp>
+    <wire from="(420,6325)" to="(440,6325)"/>
+    <comp lib="0" loc="(420,6335)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,6335)" to="(440,6335)"/>
+    <comp lib="0" loc="(420,6345)" name="Tunnel">
+      <a name="label" val="nC0"/>
+    </comp>
+    <wire from="(420,6345)" to="(440,6345)"/>
+    <wire from="(470,6320)" to="(510,6320)"/>
+    <comp lib="0" loc="(510,6320)" name="Tunnel">
+      <a name="label" val="V_term_3"/>
+    </comp>
+    <comp lib="1" loc="(470,6380)" name="AND Gate">
+      <a name="inputs" val="6"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(420,6355)" name="Tunnel">
+      <a name="label" val="A1"/>
+    </comp>
+    <wire from="(420,6355)" to="(440,6355)"/>
+    <comp lib="0" loc="(420,6365)" name="Tunnel">
+      <a name="label" val="A0"/>
+    </comp>
+    <wire from="(420,6365)" to="(440,6365)"/>
+    <comp lib="0" loc="(420,6375)" name="Tunnel">
+      <a name="label" val="B1"/>
+    </comp>
+    <wire from="(420,6375)" to="(440,6375)"/>
+    <comp lib="0" loc="(420,6385)" name="Tunnel">
+      <a name="label" val="B0"/>
+    </comp>
+    <wire from="(420,6385)" to="(440,6385)"/>
+    <comp lib="0" loc="(420,6395)" name="Tunnel">
+      <a name="label" val="C1"/>
+    </comp>
+    <wire from="(420,6395)" to="(440,6395)"/>
+    <comp lib="0" loc="(420,6405)" name="Tunnel">
+      <a name="label" val="C0"/>
+    </comp>
+    <wire from="(420,6405)" to="(440,6405)"/>
+    <wire from="(470,6380)" to="(510,6380)"/>
+    <comp lib="0" loc="(510,6380)" name="Tunnel">
+      <a name="label" val="V_term_4"/>
+    </comp>
+    <comp lib="1" loc="(750,7020)" name="OR Gate">
+      <a name="inputs" val="4"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="0" loc="(700,7005)" name="Tunnel">
+      <a name="label" val="V_term_1"/>
+    </comp>
+    <wire from="(700,7005)" to="(720,7005)"/>
+    <comp lib="0" loc="(700,7015)" name="Tunnel">
+      <a name="label" val="V_term_2"/>
+    </comp>
+    <wire from="(700,7015)" to="(720,7015)"/>
+    <comp lib="0" loc="(700,7025)" name="Tunnel">
+      <a name="label" val="V_term_3"/>
+    </comp>
+    <wire from="(700,7025)" to="(720,7025)"/>
+    <comp lib="0" loc="(700,7035)" name="Tunnel">
+      <a name="label" val="V_term_4"/>
+    </comp>
+    <wire from="(700,7035)" to="(720,7035)"/>
+    <wire from="(750,7020)" to="(840,7020)"/>
+    <comp lib="0" loc="(920,7020)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="V"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(840,7020)" to="(920,7020)"/>
+  </circuit>
+</project>
